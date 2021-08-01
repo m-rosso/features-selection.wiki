@@ -104,7 +104,7 @@ Finally, it is important to mention how regularization and shrinkage methods wor
 
 **Suggestions of approach**
 
-Once several distinct methods have been presented, it is possible to suggest distinct approaches for selecting features. In another Jupyter notebook, empirical tests will evaluate each one of the following methods at a time:
+Once several distinct methods have been presented, it is possible to suggest distinct approaches for selecting features. In this [folder](https://github.com/m-rosso/features-selection/tree/main/Empirical%20Tests) we find codes and results of empirical tests that evaluate each one of the following methods at a time:
 * Variance thresholding.
 * Correlation thresholding.
 * Supervised learning selection (using a linear estimator).
@@ -127,6 +127,8 @@ Finally, this [article](https://towardsdatascience.com/4-part-practical-study-gu
 **Conclusion**
 
 Features selection is very important for achieving the right balance between model performance and complexity. Since there are multiple relevant alternatives to adopt, understanding their differences, pros and cons is crucial to define the most adequate approach for a given empirical context. The choice of the best method depends ultimately on the complexity of the learning task, the initial number of available features and the requirements from the application. Even so, the following pipeline seems adequate for most scenarios: early selection of features, variance/correlation thresholding, and supervised learning selection or exaustive methods (depending on the volume of data).
+
+[[https://github.com/m-rosso/features-selection/blob/main/ml_pipeline.jpeg]|alt=ml_pipeline]]
 
 **References**
 
