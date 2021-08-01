@@ -128,7 +128,7 @@ Finally, this [article](https://towardsdatascience.com/4-part-practical-study-gu
 
 Features selection is very important for achieving the right balance between model performance and complexity. Since there are multiple relevant alternatives to adopt, understanding their differences, pros and cons is crucial to define the most adequate approach for a given empirical context. The choice of the best method depends ultimately on the complexity of the learning task, the initial number of available features and the requirements from the application. Even so, the following pipeline seems adequate for most scenarios: early selection of features, variance/correlation thresholding, and supervised learning selection or exaustive methods (depending on the volume of data).
 
-[[https://github.com/m-rosso/features-selection/blob/main/ml_pipeline.jpeg|alt=pipeline]]
+![ml_pipeline](https://raw.githubusercontent.com/m-rosso/features-selection/main/ml_pipeline.jpeg)
 
 **References**
 
